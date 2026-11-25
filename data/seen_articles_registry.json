@@ -787,6 +787,42 @@
       "category": "kondensat",
       "title": "Kondensat (20 listopada 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
       "url": ""
+    },
+    {
+      "date": "2026-11-25",
+      "category": "technologia",
+      "title": "No to żeśmy Riemanna usiekli (chyba)",
+      "url": "https://www.kwantowo.pl/2026/11/24/hipoteza-riemanna-padla-przed-maszyna/"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "gospodarka",
+      "title": "Miasto sprawdza dochody najemców. Czynsze mogą wzrosnąć nawet czterokrotnie",
+      "url": "https://www.bankier.pl/wiadomosc/Miasto-sprawdza-dochody-najemcow-Czynsze-moga-wzrosnac-nawet-czterokrotnie-9234733.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "historia",
+      "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+      "url": "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "polityka",
+      "title": "Dorośli bawią się w dzieci, a dzieci muszą dorastać. O infantylizacji współczesnej kultury",
+      "url": "https://klubjagiellonski.pl/2026/11/25/dorosli-bawia-sie-w-dzieci-a-dzieci-musza-dorastac-o-infantylizacji-wspolczesnej-kultury/"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "eseje",
+      "title": "Przeciw utartym kliszom: Open Thread 461",
+      "url": "https://www.astralcodexten.com/p/open-thread-461"
+    },
+    {
+      "date": "2026-11-25",
+      "category": "kondensat",
+      "title": "Kondensat (25 listopada 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
+      "url": ""
     }
   ],
   "seen_rss_urls": {
@@ -939,7 +975,32 @@
       "title": "Przeciw utartym kliszom: Pangram Isn’t Racist",
       "seen_date": "2026-11-20",
       "category": "eseje"
+    },
+    "https://www.kwantowo.pl/2026/11/24/hipoteza-riemanna-padla-przed-maszyna/": {
+      "title": "No to żeśmy Riemanna usiekli (chyba)",
+      "seen_date": "2026-11-25",
+      "category": "technologia"
+    },
+    "https://www.bankier.pl/wiadomosc/Miasto-sprawdza-dochody-najemcow-Czynsze-moga-wzrosnac-nawet-czterokrotnie-9234733.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci": {
+      "title": "Miasto sprawdza dochody najemców. Czynsze mogą wzrosnąć nawet czterokrotnie",
+      "seen_date": "2026-11-25",
+      "category": "gospodarka"
+    },
+    "https://ciekawostkihistoryczne.pl/2026/11/24/francuzi-wierzyli-ze-hitler-ich-nie-pokona-zludzenie-potegi-linii-maginota/": {
+      "title": "Francuzi wierzyli, że Hitler ich nie pokona. Złudzenie potęgi Linii Maginota",
+      "seen_date": "2026-11-25",
+      "category": "historia"
+    },
+    "https://klubjagiellonski.pl/2026/11/25/dorosli-bawia-sie-w-dzieci-a-dzieci-musza-dorastac-o-infantylizacji-wspolczesnej-kultury/": {
+      "title": "Dorośli bawią się w dzieci, a dzieci muszą dorastać. O infantylizacji współczesnej kultury",
+      "seen_date": "2026-11-25",
+      "category": "polityka"
+    },
+    "https://www.astralcodexten.com/p/open-thread-461": {
+      "title": "Przeciw utartym kliszom: Open Thread 461",
+      "seen_date": "2026-11-25",
+      "category": "eseje"
     }
   },
-  "last_updated": "2026-11-20T08:19:17.303617"
+  "last_updated": "2026-11-25T12:46:43.213279"
 }
