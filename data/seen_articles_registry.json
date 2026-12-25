@@ -991,6 +991,42 @@
       "category": "kondensat",
       "title": "Kondensat (21 grudnia 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
       "url": ""
+    },
+    {
+      "date": "2026-12-25",
+      "category": "technologia",
+      "title": "Kreacjonistyczni maskaradnicy w Polskiej Akademii Umiejętności",
+      "url": "https://www.kwantowo.pl/2026/12/23/pau-inteligentny-projekt/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "gospodarka",
+      "title": "Europa pędzi na prądzie, Polska zaciąga hamulec. Jako jedyni w UE tracimy rynek elektryków",
+      "url": "https://www.bankier.pl/wiadomosc/europa-pedzi-na-pradzie-polska-zaciaga-hamulec-jako-jedyni-w-ue-tracimy-rynek-elektrykow-9243912.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "historia",
+      "title": "W Hiszpanii tradycja szopek bożonarodzeniowych silna w domach, kościołach i muzeach",
+      "url": "https://dzieje.pl/wiadomosci/w-hiszpanii-tradycja-szopek-bozonarodzeniowych-silna-w-domach-kosciolach-i-muzeach"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "polityka",
+      "title": "Chrystus nie jest moralistą. Boże Narodzenie pokazuje, kim miał być Adam",
+      "url": "https://klubjagiellonski.pl/2026/12/25/chrystus-nie-jest-moralista-boze-narodzenie-pokazuje-godnosc-czlowieka/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "eseje",
+      "title": "Co łączy papieża ze Stanowskim i MSWiA: Entuzjazm przełomu w zderzeniu z rzeczywistością",
+      "url": "https://magazynkontakt.pl/co-laczy-papieza-ze-stanowskim-i-mswia-prezenty-i-rozgi-od-redakcji-kontaktu/"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "kondensat",
+      "title": "Kondensat (25 grudnia 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
+      "url": ""
     }
   ],
   "seen_rss_urls": {
@@ -1168,7 +1204,32 @@
       "title": "Galdamez: Należało bić faszystów",
       "seen_date": "2026-12-21",
       "category": "eseje"
+    },
+    "https://www.kwantowo.pl/2026/12/23/pau-inteligentny-projekt/": {
+      "title": "Kreacjonistyczni maskaradnicy w Polskiej Akademii Umiejętności",
+      "seen_date": "2026-12-25",
+      "category": "technologia"
+    },
+    "https://www.bankier.pl/wiadomosc/europa-pedzi-na-pradzie-polska-zaciaga-hamulec-jako-jedyni-w-ue-tracimy-rynek-elektrykow-9243912.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci": {
+      "title": "Europa pędzi na prądzie, Polska zaciąga hamulec. Jako jedyni w UE tracimy rynek elektryków",
+      "seen_date": "2026-12-25",
+      "category": "gospodarka"
+    },
+    "https://dzieje.pl/wiadomosci/w-hiszpanii-tradycja-szopek-bozonarodzeniowych-silna-w-domach-kosciolach-i-muzeach": {
+      "title": "W Hiszpanii tradycja szopek bożonarodzeniowych silna w domach, kościołach i muzeach",
+      "seen_date": "2026-12-25",
+      "category": "historia"
+    },
+    "https://klubjagiellonski.pl/2026/12/25/chrystus-nie-jest-moralista-boze-narodzenie-pokazuje-godnosc-czlowieka/": {
+      "title": "Chrystus nie jest moralistą. Boże Narodzenie pokazuje, kim miał być Adam",
+      "seen_date": "2026-12-25",
+      "category": "polityka"
+    },
+    "https://magazynkontakt.pl/co-laczy-papieza-ze-stanowskim-i-mswia-prezenty-i-rozgi-od-redakcji-kontaktu/": {
+      "title": "Co łączy papieża ze Stanowskim i MSWiA: Entuzjazm przełomu w zderzeniu z rzeczywistością",
+      "seen_date": "2026-12-25",
+      "category": "eseje"
     }
   },
-  "last_updated": "2026-12-21T18:41:43.745223"
+  "last_updated": "2026-12-25T14:47:04.613509"
 }
