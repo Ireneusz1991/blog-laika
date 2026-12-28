@@ -1,22 +1,22 @@
 # 📑 Propozycje Tematów i Konspektów Redakcyjnych — Blog Laika
-**Data przygotowania:** 19 listopada 2026 r. (czwartek)  
-**Data wyszukania i analizy trendów:** 19 listopada 2026 r.  
+**Data przygotowania:** 28 grudnia 2026 r. (poniedziałek)  
+**Data wyszukania i analizy trendów:** 28 grudnia 2026 r.  
 **Autor bloga:** Ireneusz Machowiec  
 **Profil tematyczny:** Technologia, gospodarka, historia, polityka i inne eseje — rzetelne, autorskie wpisy blogowe.  
 **Standard redakcyjny:** 100% Samokreacja — autorska synteza faktów rynkowych i historycznych z perspektywy dociekliwego laika (całkowity brak zapożyczeń tekstowych).
 
 ---
-## 1. Technologia / Oprogramowanie & Hardware: „Ekonomia i granice sztucznej inteligencji: Kto kontroluje wąskie gardła nowej rewolucji”
+## 1. Technologia / Oprogramowanie & Hardware: „Architektura przełomu czy kosztowna moda? Chłodny audyt: Claymation with Three.js”
 
 * **Kategoria:** `technologia`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** 🇺🇸 Ars Technica — [Materiał źródłowy](https://arstechnica.com/science/2026/11/watching-mouse-fight-club-teaches-the-critters-how-to-fight/)
-* **Wątek źródłowy:** Publikacja wyjściowa (Ars Technica): „Mouse fight club might explain why we like to watch violent things” (https://arstechnica.com/science/2026/11/watching-mouse-fight-club-teaches-the-critters-how-to-fight/).
-* **Proponowana grafika:** https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80
-* **Koncepcja wizualna:** Stacja robocza inżyniera z otwartą architekturą kodu i schematami algorytmów.
-* **Prompt AI dla grafiki:** `Moody editorial photo of software engineer desk with algorithmic data structures on ultra-wide screens, 8k.`
-* **Lead:** Najnowsze doniesienia z obszaru inżynierii i rynków cyfrowych (Ars Technica: „Mouse fight club might explain why we like to watch violent things”) zmusza do postawienia pytania, które rzadko pada w komunikatach prasowych korporacji: ile w tym trwałej zmiany produktywności, a ile przesuwania kosztów na użytkowników i infrastrukturę?
+* **Źródło impulsu:** 🇺🇸 Hacker News (Y Combinator) — [Materiał źródłowy](https://github.com/fournarin/claymation)
+* **Wątek źródłowy:** Publikacja wyjściowa (Hacker News (Y Combinator)): „Claymation with Three.js” (https://github.com/fournarin/claymation).
+* **Proponowana grafika:** https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80
+* **Koncepcja wizualna:** Zbliżenie na płytę główną serwera z magistralami optycznymi i pamięcią HBM.
+* **Prompt AI dla grafiki:** `Close up architectural view of high-bandwidth memory server motherboard, optical bus lines, depth of field, 8k.`
+* **Lead:** Najnowsze doniesienia z obszaru inżynierii i rynków cyfrowych (Hacker News (Y Combinator): „Claymation with Three.js”) zmusza do postawienia pytania, które rzadko pada w komunikatach prasowych korporacji: ile w tym trwałej zmiany produktywności, a ile przesuwania kosztów na użytkowników i infrastrukturę?
 * **Kluczowa teza wpisu:**  
   *Każda fala przyspieszenia technologicznego rozstrzyga się nie na slajdach prezentacji, lecz na poziomie fizycznych ograniczeń energii, kosztu krańcowego obliczeń oraz tego, kto zachowuje kontrolę nad warstwą danych i standardem technicznym.*
 * **Kluczowe wątki i konspekt wpisu:**
@@ -27,7 +27,7 @@
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-W świecie technologii przyzwyczailiśmy się do nieustannego stanu wyjątkowego. Niemal każdy tydzień przynosi doniesienia o przełomie, który ma unieważnić dotychczasowe reguły gry. Wątek podjęty w bieżących analizach (Ars Technica: *„Mouse fight club might explain why we like to watch violent things”*) warto jednak potraktować nie jako okazję do powtarzania branżowego entuzjazmu, lecz jako punkt wyjścia do chłodnego audytu z perspektywy dociekliwego laika.
+W świecie technologii przyzwyczailiśmy się do nieustannego stanu wyjątkowego. Niemal każdy tydzień przynosi doniesienia o przełomie, który ma unieważnić dotychczasowe reguły gry. Wątek podjęty w bieżących analizach (Hacker News (Y Combinator): *„Claymation with Three.js”*) warto jednak potraktować nie jako okazję do powtarzania branżowego entuzjazmu, lecz jako punkt wyjścia do chłodnego audytu z perspektywy dociekliwego laika.
 
 ### Fakty inżynieryjne kontra ekonomia obietnic
 
@@ -45,15 +45,15 @@ Zanim podpiszemy kolejny abonament na „rewolucyjne” rozwiązanie, warto zada
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Ekonomia i granice sztucznej inteligencji: Kto kontroluje wąskie gardła nowej rewolucji
+# Architektura przełomu czy kosztowna moda? Chłodny audyt: Claymation with Three.js
 
-Analiza tematu podjętego przez 🇺🇸 **Ars Technica** (*„Mouse fight club might explain why we like to watch violent things”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
+Analiza tematu podjętego przez 🇺🇸 **Hacker News (Y Combinator)** (*„Claymation with Three.js”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
 
 ---
 
 ### 1. Twardy bilans faktów
 
-Watching fights wasn't as good as practical experience, but it got the mice halfway there.
+Comments
 Sprawa sprowadza się do prostej zależności: kto kontroluje reguły gry i technologię, ten dyktuje warunki marżowe i prawne. Kto jedynie korzysta z gotowych rozwiązań, płaci premię za zależność.
 
 ### 2. Odniesienie do realiów Polski i Europy Środkowej
@@ -69,17 +69,17 @@ Na polskim rynku technologicznym bezkrytyczny entuzjazm wobec zagranicznych giga
 
 ---
 
-## 2. Gospodarka / Finanse Publiczne & Rynki: „Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”
+## 2. Gospodarka / Finanse Publiczne & Rynki: „Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”
 
 * **Kategoria:** `gospodarka`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** 🇵🇱 8000 (Osiem tysięcy / osiemtysiecy.pl) — [Materiał źródłowy](https://www.bankier.pl/wiadomosc/Nvidia-bez-Huanga-Zarzadzajacy-mTFI-Wall-Street-gra-koniec-cyklu-w-polprzewodnikach-9231410.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci)
-* **Wątek źródłowy:** Publikacja wyjściowa („Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
-* **Proponowana grafika:** https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80
-* **Koncepcja wizualna:** Arkusze bilansowe i kalkulacje makroekonomiczne w surowym świetle gabinetu.
-* **Prompt AI dla grafiki:** `Minimalist macroeconomics desk with bond sheets and financial reports, warm tungsten lamp, 8k.`
-* **Lead:** Wokół bieżących wydarzeń gospodarczych (8000 (Osiem tysięcy / osiemtysiecy.pl): „Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”) narasta szum krótkoterminowych komentarzy rynkowych. Tymczasem pod powierzchnią bieżących notowań kryje się twardy spór o to, kto poniesie realny koszt dostosowania w gospodarce o wysokim koszcie kapitału.
+* **Źródło impulsu:** 🇵🇱 8000 (Osiem tysięcy / osiemtysiecy.pl) — [Materiał źródłowy](https://www.bankier.pl/wiadomosc/ostatnia-sesja-w-roku-na-ksiegowanie-strat-przyniosla-wzrosty-gieldy-w-dniu-ataku-na-kube-9244277.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci)
+* **Wątek źródłowy:** Publikacja wyjściowa („Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
+* **Proponowana grafika:** https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80
+* **Koncepcja wizualna:** Wykresy obligacji skarbowych i dynamiki stóp procentowych na ciemnym ekranie analitycznym.
+* **Prompt AI dla grafiki:** `Financial terminal analytics display, macro yield curve charts, high contrast editorial photo, 8k.`
+* **Lead:** Wokół bieżących wydarzeń gospodarczych (8000 (Osiem tysięcy / osiemtysiecy.pl): „Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”) narasta szum krótkoterminowych komentarzy rynkowych. Tymczasem pod powierzchnią bieżących notowań kryje się twardy spór o to, kto poniesie realny koszt dostosowania w gospodarce o wysokim koszcie kapitału.
 * **Kluczowa teza wpisu:**  
   *W ekonomii nie istnieją darmowe posunięcia — każda interwencja regulacyjna, celna lub monetarna jest ukrytym transferem zasobów pomiędzy konsumentami, eksporterami, budżetem państwa a posiadaczami aktywów trwałych.*
 * **Kluczowe wątki i konspekt wpisu:**
@@ -90,7 +90,7 @@ Na polskim rynku technologicznym bezkrytyczny entuzjazm wobec zagranicznych giga
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-Ekonomia w wydaniu medialnym często przypomina relację sportową: indeksy wzrosły o pół procenta, bank centralny zmienił ton komunikatu, a analitycy skorygowali prognozę kwartalną. Jednak bieżąca debata rynkowa (8000 (Osiem tysięcy / osiemtysiecy.pl): *„Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”*) dotyka znacznie głębszej warstwy — strukturalnej równowagi między światem papierowych zobowiązań a realną zdolnością gospodarki do wytwarzania dóbr i usług.
+Ekonomia w wydaniu medialnym często przypomina relację sportową: indeksy wzrosły o pół procenta, bank centralny zmienił ton komunikatu, a analitycy skorygowali prognozę kwartalną. Jednak bieżąca debata rynkowa (8000 (Osiem tysięcy / osiemtysiecy.pl): *„Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”*) dotyka znacznie głębszej warstwy — strukturalnej równowagi między światem papierowych zobowiązań a realną zdolnością gospodarki do wytwarzania dóbr i usług.
 
 ### Efekt drugiego rzędu, czyli czego nie widać w nagłówkach
 
@@ -108,15 +108,15 @@ Gdy słyszymy o kolejnym pakiecie stymulacyjnym lub nowej barierze handlowej maj
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach
+# Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę
 
-Analiza tematu podjętego przez 🇵🇱 **8000 (Osiem tysięcy / osiemtysiecy.pl)** (*„Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
+Analiza tematu podjętego przez 🇵🇱 **8000 (Osiem tysięcy / osiemtysiecy.pl)** (*„Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
 
 ---
 
 ### 1. Twardy bilans faktów
 
-Nvidia znów pobiła oczekiwania co do wyników, ale Wall Street tnie wyceny i z niepokojem patrzy na 2028 rok. O opóźnionym raporcie 10-Q, dochodzeniach w Azji oraz przyszłości giganta bez Jensena Huanga rozmawiamy z Tomaszem Smolarkiem, zarządzającym portfelami w mTFI.
+Pierwsza poświąteczna sesja na warszawskim parkiecie przebiegła pod znakiem wyraźnego optymizmu i oderwania od nerwowych nastrojów za oceanem. Podczas gdy Wall Street reagowała spadkami na amerykański atak na Kubę, warszawskie indeksy pewnie parły w górę, a mWIG40 wyśrubował kolejne historyczne maksimum. Poniedziałek był ostatnią szansą na transakcje rozlicz
 Sprawa sprowadza się do prostej zależności: kto kontroluje reguły gry i technologię, ten dyktuje warunki marżowe i prawne. Kto jedynie korzysta z gotowych rozwiązań, płaci premię za zależność.
 
 ### 2. Odniesienie do realiów Polski i Europy Środkowej
@@ -132,17 +132,17 @@ W realiach polskiej gospodarki, opartej wciąż na silnym sektorze przetwórczym
 
 ---
 
-## 3. Historia / Węzłowe Lekcje Dziejów: „Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał: Przełom w świetle dawnych doświadczeń”
+## 3. Historia / Węzłowe Lekcje Dziejów: „98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”
 
 * **Kategoria:** `historia`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** 🇵🇱 CiekawostkiHistoryczne.pl — [Materiał źródłowy](https://ciekawostkihistoryczne.pl/2026/11/19/jak-ludwik-pobozny-bratanka-oslepil-i-pokute-odbyc-musial/)
-* **Wątek źródłowy:** Publikacja wyjściowa („Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
-* **Proponowana grafika:** https://images.unsplash.com/photo-1461360370896-922624d12aa1?auto=format&fit=crop&w=1200&q=80
-* **Koncepcja wizualna:** Zabytkowe mapy szlaków handlowych i dokumenty traktatowe w świetle lampy bibliotecznej.
-* **Prompt AI dla grafiki:** `Still life of antique maritime trade maps, parchment documents, brass magnifying glass, historical journalism, 8k.`
-* **Lead:** Wątek historyczny przywołany w bieżących publikacjach (CiekawostkiHistoryczne.pl: „Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”) to nie antykwaryczna ciekawostka, lecz lustro, w którym z zaskakującą ostrością przeglądają się współczesne dylematy władzy, logistyki i ludzkich złudzeń.
+* **Źródło impulsu:** 🇵🇱 Dzieje.pl (PAP & Muzeum Historii Polski) — [Materiał źródłowy](https://dzieje.pl/wiadomosci/98-lat-pll-lot-od-przedwojennych-tras-po-dalekie-polaczenia-miedzykontynentalne)
+* **Wątek źródłowy:** Publikacja wyjściowa („98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
+* **Proponowana grafika:** https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=80
+* **Koncepcja wizualna:** Rękopisy archiwalne i stare pieczęcie państwowe symbolizujące mechanizmy dawnej dyplomacji.
+* **Prompt AI dla grafiki:** `Close up of historical diplomatic archives, bound leather folios, wax seals, archival warmth, 8k.`
+* **Lead:** Wątek historyczny przywołany w bieżących publikacjach (Dzieje.pl (PAP & Muzeum Historii Polski): „98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”) to nie antykwaryczna ciekawostka, lecz lustro, w którym z zaskakującą ostrością przeglądają się współczesne dylematy władzy, logistyki i ludzkich złudzeń.
 * **Kluczowa teza wpisu:**  
   *Technologia i kostiumy epok zmieniają się nie do poznania, ale logika działania instytucji, granice wydolności skarbowej państwa oraz cena strategicznej pychy pozostają w historii niemal niezmienne.*
 * **Kluczowe wątki i konspekt wpisu:**
@@ -153,7 +153,7 @@ W realiach polskiej gospodarki, opartej wciąż na silnym sektorze przetwórczym
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-Historia wykładana w szkołach bywa najczęściej zbiorem dat, traktatów i nazwisk wodzów, ułożonym w gładką opowieść, w której skutki wydają się nieuchronne. Dopiero gdy przyjrzymy się konkretnemu wycinkowi przeszłości z bliska — tak jak prowokuje do tego wątek z publikacji CiekawostkiHistoryczne.pl (*„Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”*) — dostrzegamy, że ludzie dawnych epok działali w takiej samej mgle niepewności, pod presją braków budżetowych, błędnych raportów i krótkowzrocznych ambicji, jak współcześni decydenci.
+Historia wykładana w szkołach bywa najczęściej zbiorem dat, traktatów i nazwisk wodzów, ułożonym w gładką opowieść, w której skutki wydają się nieuchronne. Dopiero gdy przyjrzymy się konkretnemu wycinkowi przeszłości z bliska — tak jak prowokuje do tego wątek z publikacji Dzieje.pl (PAP & Muzeum Historii Polski) (*„98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”*) — dostrzegamy, że ludzie dawnych epok działali w takiej samej mgle niepewności, pod presją braków budżetowych, błędnych raportów i krótkowzrocznych ambicji, jak współcześni decydenci.
 
 ### Materialny szkielet wielkich wydarzeń
 
@@ -171,15 +171,15 @@ Skoro studiujemy historię po to, by nie powtarzać katastrof przeszłości, to 
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał: Przełom w świetle dawnych doświadczeń
+# 98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne
 
-Analiza tematu podjętego przez 🇵🇱 **CiekawostkiHistoryczne.pl** (*„Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
+Analiza tematu podjętego przez 🇵🇱 **Dzieje.pl (PAP & Muzeum Historii Polski)** (*„98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
 
 ---
 
 ### 1. Twardy bilans faktów
 
-Czy ktoś wprowadził Ludwika Pobożnego w błąd? A może jego bratanek rzeczywiście się zbuntował? Tak czy inaczej, cesarz potraktował go wyjątkowo brutalnie. Dopiero wymowny tekst wizyjny i seria nieszczęść, które dotknęły państwo, skłoniły władcę do odpokutowania za swój czyn. The post Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał? first appeared o
+Polskie Linie Lotnicze LOT obchodzą 98-lecie działalności.
 Sprawa sprowadza się do prostej zależności: kto kontroluje reguły gry i technologię, ten dyktuje warunki marżowe i prawne. Kto jedynie korzysta z gotowych rozwiązań, płaci premię za zależność.
 
 ### 2. Odniesienie do realiów Polski i Europy Środkowej
@@ -195,17 +195,17 @@ Dla Polaków lekcje historii nie są abstrakcją akademicką, lecz podręcznikie
 
 ---
 
-## 4. Polityka / Geopolityka & Bezpieczeństwo: „Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”
+## 4. Polityka / Geopolityka & Bezpieczeństwo: „Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie: Pomiędzy siłą buntu a bezwładem instytucji”
 
 * **Kategoria:** `polityka`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** 🇵🇱 Klub Jagielloński — [Materiał źródłowy](https://klubjagiellonski.pl/2026/11/19/dabrowszczacy-nie-powinni-byc-upamietniani-polska-to-nie-hiszpania/)
-* **Wątek źródłowy:** Publikacja wyjściowa („Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
-* **Proponowana grafika:** https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1200&q=80
-* **Koncepcja wizualna:** Pusta sala obrad międzynarodowego szczytu geopolitycznego z mikrofonami i pulpitami.
-* **Prompt AI dla grafiki:** `Empty diplomatic summit conference hall, clean microphones on wooden desks, Foreign Affairs style, 8k.`
-* **Lead:** Bieżąca analiza z obszaru bezpieczeństwa i myśli państwowej (Klub Jagielloński: „Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”) odsłania napięcie między oficjalnym językiem dyplomatycznych komunikatów a twardą grą interesów w zmieniającej się architekturze międzynarodowej.
+* **Źródło impulsu:** 🇵🇱 Klub Jagielloński — [Materiał źródłowy](https://klubjagiellonski.pl/2026/12/28/lego-carlsberg-i-potega-danii-dlaczego-maly-kraj-potrafi-budowac-wielki-kapital-a-polska-nie/)
+* **Wątek źródłowy:** Publikacja wyjściowa („Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
+* **Proponowana grafika:** https://images.unsplash.com/photo-1575320181282-9afab399332c?auto=format&fit=crop&w=1200&q=80
+* **Koncepcja wizualna:**  Flagi państwowe powiewające na wietrze przed budynkiem dyplomatycznym.
+* **Prompt AI dla grafiki:** `Documentary photo of diplomatic flags against overcast sky, crisp editorial geopolitics aesthetic, 8k.`
+* **Lead:** Bieżąca analiza z obszaru bezpieczeństwa i myśli państwowej (Klub Jagielloński: „Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie?”) odsłania napięcie między oficjalnym językiem dyplomatycznych komunikatów a twardą grą interesów w zmieniającej się architekturze międzynarodowej.
 * **Kluczowa teza wpisu:**  
   *Sprawczość państwa w XXI wieku nie wynika z moralnej słuszności postulatów, lecz ze zdolności wykonawczej instytucji, rezerw przemysłowo-energetycznych oraz umiejętności budowania koalicji wokół wymiernych interesów.*
 * **Kluczowe wątki i konspekt wpisu:**
@@ -216,7 +216,7 @@ Dla Polaków lekcje historii nie są abstrakcją akademicką, lecz podręcznikie
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-Współczesna polityka cierpi na chroniczny nadmiar słów i dotkliwy deficyt długofalowego planowania. Kiedy wczytamy się w diagnozę zarysowaną na łamach Klub Jagielloński (*„Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”*), wyraźnie widać, że pod powierzchnią codziennych sporów partyjnych przesuwają się znacznie poważniejsze płyty tektoniczne: architektura bezpieczeństwa, suwerenność regulacyjna oraz wydolność aparatu państwowego.
+Współczesna polityka cierpi na chroniczny nadmiar słów i dotkliwy deficyt długofalowego planowania. Kiedy wczytamy się w diagnozę zarysowaną na łamach Klub Jagielloński (*„Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie?”*), wyraźnie widać, że pod powierzchnią codziennych sporów partyjnych przesuwają się znacznie poważniejsze płyty tektoniczne: architektura bezpieczeństwa, suwerenność regulacyjna oraz wydolność aparatu państwowego.
 
 ### Państwo deklaratywne kontra państwo sprawcze
 
@@ -234,15 +234,15 @@ Dlaczego w naszej debacie publicznej poświęcamy 90% energii na personalne poty
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania
+# Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie: Pomiędzy siłą buntu a bezwładem instytucji
 
-Analiza tematu podjętego przez 🇵🇱 **Klub Jagielloński** (*„Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
+Analiza tematu podjętego przez 🇵🇱 **Klub Jagielloński** (*„Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie?”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
 
 ---
 
 ### 1. Twardy bilans faktów
 
-Historia Polski różni się od historii Hiszpanii, stąd nasz stosunek do dąbrowszczaków – polskich ochotników, walczących razem z komunistami przeciwko wojskom gen. Francisco Franco – nie powinien być analogiczny do tego w debacie historycznej, jaka toczy się w Hiszpanii. Dąbrowszczaków należy pozostawić na marginesie polskiej historii, a polska lewica nie pow
+W święta dzieci układają Lego, a dorośli sięgają po Carlsberga. Nie każdy wie, że obie marki pochodzą z niewielkiej Danii. I nie jest to przypadek, lecz efekt świadomego podejścia do budowania narodowego kapitału. Dlaczego Duńczycy potrafili stworzyć globalne potęgi gospodarcze, a Polska wciąż ma z tym problem? W najnowszym odcinku podcastu „Pola. Kapitał Po
 Sprawa sprowadza się do prostej zależności: kto kontroluje reguły gry i technologię, ten dyktuje warunki marżowe i prawne. Kto jedynie korzysta z gotowych rozwiązań, płaci premię za zależność.
 
 ### 2. Odniesienie do realiów Polski i Europy Środkowej
@@ -258,17 +258,17 @@ W geopolitycznym położeniu Polski każda zmiana równowagi sił wymaga bezwzgl
 
 ---
 
-## 5. Inne eseje / Społeczeństwo & Filozofia Laika: „Szczęśniak, Nowak. Jaka będzie przyszłość mediów: Entuzjazm przełomu w zderzeniu z rzeczywistością”
+## 5. Inne eseje / Społeczeństwo & Filozofia Laika: „Przeciw utartym kliszom: What Child Is This”
 
 * **Kategoria:** `eseje`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** 🇵🇱 Magazyn Kontakt — [Materiał źródłowy](https://magazynkontakt.pl/szczesniak-nowak-jaka-bedzie-przyszlosc-mediow/)
-* **Wątek źródłowy:** Publikacja wyjściowa („Szczęśniak, Nowak. Jaka będzie przyszłość mediów?”): temat wywołujący debatę o długofalowych skutkach strukturalnych.
-* **Proponowana grafika:** https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=1200&q=80
-* **Koncepcja wizualna:** Otwarta książka z widoczną typografią i grą cieni na zadrukowanych stronach.
-* **Prompt AI dla grafiki:** `Extreme close up of open book pages with classic serif typography, tactile paper texture, 8k.`
-* **Lead:** Wątek z bieżącej lektury (Magazyn Kontakt: „Szczęśniak, Nowak. Jaka będzie przyszłość mediów?”) skłania do zatrzymania się w codziennym pośpiechu i przyjrzenia się temu, jak współczesna kultura informacyjna zmienia nasz sposób myślenia, wartościowania i rozmowy.
+* **Źródło impulsu:** 🇺🇸 Astral Codex Ten (Scott Alexander) — [Materiał źródłowy](https://www.astralcodexten.com/p/what-child-is-this)
+* **Wątek źródłowy:** Publikacja wyjściowa (Astral Codex Ten (Scott Alexander)): „What Child Is This” (https://www.astralcodexten.com/p/what-child-is-this).
+* **Proponowana grafika:** https://images.unsplash.com/photo-1507842229452-78d10a4e7039?auto=format&fit=crop&w=1200&q=80
+* **Koncepcja wizualna:** Klimatyczna biblioteka z wysokimi regałami i światłem wpadającym przez okno.
+* **Prompt AI dla grafiki:** `Warm editorial interior of classical library, endless bookshelves, sunlight streaming through windows, 8k.`
+* **Lead:** Wątek z bieżącej lektury (Astral Codex Ten (Scott Alexander): „What Child Is This”) skłania do zatrzymania się w codziennym pośpiechu i przyjrzenia się temu, jak współczesna kultura informacyjna zmienia nasz sposób myślenia, wartościowania i rozmowy.
 * **Kluczowa teza wpisu:**  
   *W epoce nadpodaży opinii i gotowych tożsamościowych szablonów największym luksusem — a zarazem aktem intelektualnej odwagi — staje się samodzielny osąd oparty na cierpliwej weryfikacji źródeł i gotowości do powiedzenia „nie wiem, sprawdźmy”.*
 * **Kluczowe wątki i konspekt wpisu:**
@@ -279,7 +279,7 @@ W geopolitycznym położeniu Polski każda zmiana równowagi sił wymaga bezwzgl
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-Żyjemy w dziwnym paradoksie: nigdy wcześniej w dziejach ludzkości dostęp do wiedzy, archiwów naukowych i danych źródłowych nie był tak prosty i darmowy, a jednocześnie nigdy wcześniej tak trudno nie przychodziło nam skupienie uwagi na dłużej niż trzy minuty. Lektura wątku poruszonego przez Magazyn Kontakt (*„Szczęśniak, Nowak. Jaka będzie przyszłość mediów?”*) otwiera przestrzeń do refleksji, na którą rzadko pozwalają nam algorytmy codziennych mediów.
+Żyjemy w dziwnym paradoksie: nigdy wcześniej w dziejach ludzkości dostęp do wiedzy, archiwów naukowych i danych źródłowych nie był tak prosty i darmowy, a jednocześnie nigdy wcześniej tak trudno nie przychodziło nam skupienie uwagi na dłużej niż trzy minuty. Lektura wątku poruszonego przez Astral Codex Ten (Scott Alexander) (*„What Child Is This”*) otwiera przestrzeń do refleksji, na którą rzadko pozwalają nam algorytmy codziennych mediów.
 
 ### Tyrania natychmiastowej opinii
 
@@ -297,15 +297,15 @@ Gdybyśmy przez najbliższy miesiąc całkowicie zrezygnowali z komentowania spr
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Szczęśniak, Nowak. Jaka będzie przyszłość mediów: Entuzjazm przełomu w zderzeniu z rzeczywistością
+# Przeciw utartym kliszom: What Child Is This
 
-Analiza tematu podjętego przez 🇵🇱 **Magazyn Kontakt** (*„Szczęśniak, Nowak. Jaka będzie przyszłość mediów?”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
+Analiza tematu podjętego przez 🇺🇸 **Astral Codex Ten (Scott Alexander)** (*„What Child Is This”*) z perspektywy polskich uwarunkowań rynkowych i suwerenności regulacyjnej. Odrzucamy korporacyjny żargon i zachodnie kalki pojęciowe — skupiamy się na twardym rachunku zysków, kosztów i ryzyk dla polskiego przedsiębiorcy i obywatela.
 
 ---
 
 ### 1. Twardy bilans faktów
 
-2 grudnia, godz. 18:00 Faktyczny Dom Kultury, ul. Gałczyńskiego 12, Warszawa Stary ekosystem medialny umiera, nowy dopiero się rodzi. Tradycyjne media tracą zasoby i funkcję kontrolną, informację o świecie coraz częściej czerpiemy z platform reklamowych udających media społecznościowe, a granica między dziennikarstwem a influencingiem zaciera się. Co robić,
+...
 Sprawa sprowadza się do prostej zależności: kto kontroluje reguły gry i technologię, ten dyktuje warunki marżowe i prawne. Kto jedynie korzysta z gotowych rozwiązań, płaci premię za zależność.
 
 ### 2. Odniesienie do realiów Polski i Europy Środkowej
@@ -321,40 +321,40 @@ W polskiej debacie publicznej zbyt często kopiujemy spory zza oceanu, zapominaj
 
 ---
 
-## 6. Inne eseje / Kondensat (Wielowątkowa Synteza Analityczna): „Kondensat (19 listopada 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia”
+## 6. Inne eseje / Kondensat (Wielowątkowa Synteza Analityczna): „Kondensat (28 grudnia 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia”
 
 * **Kategoria:** `eseje`
-* **Data wyszukania:** 19 listopada 2026 r.
+* **Data wyszukania:** 28 grudnia 2026 r.
 * **Model powstawania:** 100% Samokreacja (autorska synteza faktów, zero zapożyczeń)
-* **Źródło impulsu:** ⚡ Konglomerat Wielowątkowy: 🇺🇸 Ars Technica + 🇵🇱 8000 (Osiem tysięcy / osiemtysiecy.pl) + 🇵🇱 Klub Jagielloński + 🇵🇱 CiekawostkiHistoryczne.pl
-* **Wątek źródłowy:** Autorska synteza łącząca cztery bieżące tematy: [Tech] Mouse fight club might explain why we like to watch vio | [Gosp] Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra k | [Pol] Dąbrowszczacy nie powinni być upamiętniani. Polska to n | [Hist] Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musi.
+* **Źródło impulsu:** ⚡ Konglomerat Wielowątkowy: 🇺🇸 Hacker News (Y Combinator) + 🇵🇱 8000 (Osiem tysięcy / osiemtysiecy.pl) + 🇵🇱 Klub Jagielloński + 🇵🇱 Dzieje.pl (PAP & Muzeum Historii Polski)
+* **Wątek źródłowy:** Autorska synteza łącząca cztery bieżące tematy: [Tech] Claymation with Three.js | [Gosp] Ostatnia sesja w roku na księgowanie strat przyniosła w | [Pol] Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potr | [Hist] 98 lat PLL LOT: od przedwojennych tras po dalekie połąc.
 * **Proponowana grafika:** https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=1200&q=80
 * **Koncepcja wizualna:** Złożona sieć światłowodowa i magistrale surowcowe łączące kontynenty w jeden wielowątkowy węzeł.
 * **Prompt AI dla grafiki:** `Conceptual editorial photograph of illuminated global infrastructure nodes, fiber optic blue and amber energy pipelines intersecting, 8k.`
-* **Lead:** Kiedy spojrzymy łącznie na najważniejsze procesy w technologii, finansów i geopolityki (19 listopada 2026 r.), zamiast pojedynczych newsów wyłania się spójny mechanizm wielkiego przetasowania kapitału i potęgi.
+* **Lead:** Kiedy spojrzymy łącznie na najważniejsze procesy w technologii, finansów i geopolityki (28 grudnia 2026 r.), zamiast pojedynczych newsów wyłania się spójny mechanizm wielkiego przetasowania kapitału i potęgi.
 * **Kluczowa teza wpisu:**  
   *Najważniejsze procesy XXI wieku zachodzą na styku dziedzin: między mocą obliczeniową, kosztem długu i bezpieczeństwem szlaków dostaw. Kto analizuje je osobno, widzi jedynie szum informacyjny; kto łączy je w jeden model, rozumie kierunek zmiany.*
 * **Kluczowe wątki i konspekt wpisu:**
-  1. Wymiar technologiczny: Wnioski wokół tematu „Mouse fight club might explain why we like to watch violent things”.
-  2. Wektor kapitałowy: Presja makroekonomiczna i koszt pieniądza na tle „Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w p”.
-  3. Wektor geopolityczny i historyczny: Zderzenie „Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hi” z lekcją „Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”.
+  1. Wymiar technologiczny: Wnioski wokół tematu „Claymation with Three.js”.
+  2. Wektor kapitałowy: Presja makroekonomiczna i koszt pieniądza na tle „Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy ”.
+  3. Wektor geopolityczny i historyczny: Zderzenie „Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi b” z lekcją „98 lat PLL LOT: od przedwojennych tras po dalekie połączenia”.
   4. Pytanie dociekliwego laika: Dlaczego wciąż analizujemy technologię, budżet państwa i bezpieczeństwo w osobnych szufladach, skoro w realnym świecie stanowią one jeden i ten sam rachunek suwerenności?
 
 ### 📝 Gotowy szkic wpisu do weryfikacji i publikacji (Wersja A — Autorska):
 
-Tradycyjne media dzielą rzeczywistość na szczelne przegródki: osobno czytamy dział technologiczny, osobno tabelki giełdowe, osobno depesze dyplomatyczne, a w weekendowy wieczór sięgamy po dodatek historyczny. Problem polega na tym, że realny świat nie zna podziału na redakcyjne działy. Zestawienie najważniejszych tematów z **19 listopada 2026 r.** pokazuje jak na dłoni, że te cztery wektory tworzą jeden nierozerwalny układ naczyń połączonych.
+Tradycyjne media dzielą rzeczywistość na szczelne przegródki: osobno czytamy dział technologiczny, osobno tabelki giełdowe, osobno depesze dyplomatyczne, a w weekendowy wieczór sięgamy po dodatek historyczny. Problem polega na tym, że realny świat nie zna podziału na redakcyjne działy. Zestawienie najważniejszych tematów z **28 grudnia 2026 r.** pokazuje jak na dłoni, że te cztery wektory tworzą jeden nierozerwalny układ naczyń połączonych.
 
 ### I. Technologia i fizyczny rachunek mocy
 
-W warstwie technologicznej dzisiejszą uwagę przykuwa wątek *„Mouse fight club might explain why we like to watch violent things”*. Jeszcze niedawno postęp cyfrowy wydawał się zawieszony w próżni czystego oprogramowania. Dziś widzimy wyraźnie, że każda innowacja obliczeniowa natychmiast zderza się z twardym bilansem energetycznym, dostępnością komponentów i walką o kontrolę nad infrastrukturą krytyczną. Kod bez suwerennego zaplecza sprzętowego przestaje być gwarancją przewagi.
+W warstwie technologicznej dzisiejszą uwagę przykuwa wątek *„Claymation with Three.js”*. Jeszcze niedawno postęp cyfrowy wydawał się zawieszony w próżni czystego oprogramowania. Dziś widzimy wyraźnie, że każda innowacja obliczeniowa natychmiast zderza się z twardym bilansem energetycznym, dostępnością komponentów i walką o kontrolę nad infrastrukturą krytyczną. Kod bez suwerennego zaplecza sprzętowego przestaje być gwarancją przewagi.
 
 ### II. Makroekonomia i dyscyplina kosztu pieniądza
 
-To prowadzi nas bezpośrednio do drugiego wymiaru obecnej sytuacji — sfery gospodarczej (*„Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”*). Kapitał przestał być darmowy, a inwestorzy oraz budżety państw muszą wybierać między obsługą narosłych zobowiązań a finansowaniem modernizacji przemysłowej. Przedsiębiorstwa i rządy, które przespały dekadę niskich stóp, płacą dziś podwójną premię za ryzyko.
+To prowadzi nas bezpośrednio do drugiego wymiaru obecnej sytuacji — sfery gospodarczej (*„Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”*). Kapitał przestał być darmowy, a inwestorzy oraz budżety państw muszą wybierać między obsługą narosłych zobowiązań a finansowaniem modernizacji przemysłowej. Przedsiębiorstwa i rządy, które przespały dekadę niskich stóp, płacą dziś podwójną premię za ryzyko.
 
 ### III. Geopolityka i analogia historyczna
 
-Kiedy nałożymy na to dzisiejszy wymiar polityczno-strategiczny (*„Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”*) oraz perspektywę historyczną (*„Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”*), wyłania się pełny obraz epoki przejściowej. Dokładnie tak jak w przełomowych dekadach minionych stuleci, o pozycji państwa nie decydują uroczyste deklaracje, lecz zdolność do zintegrowania trzech elementów: własnej myśli inżynieryjnej, zdrowych finansów publicznych oraz sprawnej logistyki państwowej.
+Kiedy nałożymy na to dzisiejszy wymiar polityczno-strategiczny (*„Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie?”*) oraz perspektywę historyczną (*„98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”*), wyłania się pełny obraz epoki przejściowej. Dokładnie tak jak w przełomowych dekadach minionych stuleci, o pozycji państwa nie decydują uroczyste deklaracje, lecz zdolność do zintegrowania trzech elementów: własnej myśli inżynieryjnej, zdrowych finansów publicznych oraz sprawnej logistyki państwowej.
 
 ### Wnioski i pytanie dociekliwego laika
 
@@ -362,20 +362,20 @@ Patrząc na te cztery zjawiska jednocześnie, trudno oprzeć się wrażeniu, że
 
 ### 🦅 Alternatywny szkic (Wersja B — Polski kontekst & Kondensacja):
 
-# Kondensat (19 listopada 2026 r.): Krzem, kapitał i bezpieczeństwo — bilans polski
+# Kondensat (28 grudnia 2026 r.): Krzem, kapitał i bezpieczeństwo — bilans polski
 
-Przekrojowa analiza czterech kluczowych zjawisk (19 listopada 2026 r.) pod kątem interesu polskiego państwa, przedsiębiorstw i konsumentów: od infrastruktury obliczeniowej po stabilność makroekonomiczną.
+Przekrojowa analiza czterech kluczowych zjawisk (28 grudnia 2026 r.) pod kątem interesu polskiego państwa, przedsiębiorstw i konsumentów: od infrastruktury obliczeniowej po stabilność makroekonomiczną.
 
 ---
 
 ### 1. Technologia a polska infrastruktura cyfrowa
-Wątek *„Mouse fight club might explain why we like to watch violent things”* przypomina, że Polska nie może poprzestawać na byciu rynkiem zbytu dla zagranicznych monopoli chmurowych. Prawdziwa suwerenność wymaga budowy krajowych centrów danych zasilanych stabilną energią oraz rozwoju własnych modeli i kadr inżynieryjnych.
+Wątek *„Claymation with Three.js”* przypomina, że Polska nie może poprzestawać na byciu rynkiem zbytu dla zagranicznych monopoli chmurowych. Prawdziwa suwerenność wymaga budowy krajowych centrów danych zasilanych stabilną energią oraz rozwoju własnych modeli i kadr inżynieryjnych.
 
 ### 2. Koszt kapitału i finanse w Polsce
-Z perspektywy gospodarczej (*„Nvidia bez Huanga. Zarządzający mTFI: Wall Street gra koniec cyklu w półprzewodnikach”*) utrzymujący się wysoki koszt kapitału zmusza polskie firmy do dyscypliny inwestycyjnej. Nie ma powrotu do taniego długu — wygrywają przedsiębiorstwa posiadające realną rentowność operacyjną i zdolność do obrony marż.
+Z perspektywy gospodarczej (*„Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę”*) utrzymujący się wysoki koszt kapitału zmusza polskie firmy do dyscypliny inwestycyjnej. Nie ma powrotu do taniego długu — wygrywają przedsiębiorstwa posiadające realną rentowność operacyjną i zdolność do obrony marż.
 
 ### 3. Geopolityka i odporność strategiczna kraju
-Zderzenie wątku międzynarodowego (*„Dąbrowszczacy nie powinni być upamiętniani. Polska to nie Hiszpania”*) z lekcją historii (*„Jak Ludwik Pobożny bratanka oślepił i pokutę odbyć musiał?”*) prowadzi do jednego wniosku: w Europie Środkowej bezpieczeństwo jest niepodzielne. Zdolność obronna to nie tylko zakupy sprzętu, ale wydolność polskiego przemysłu, odporność sieci energetycznych i szczelność instytucji.
+Zderzenie wątku międzynarodowego (*„Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie?”*) z lekcją historii (*„98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne”*) prowadzi do jednego wniosku: w Europie Środkowej bezpieczeństwo jest niepodzielne. Zdolność obronna to nie tylko zakupy sprzętu, ale wydolność polskiego przemysłu, odporność sieci energetycznych i szczelność instytucji.
 
 ### Co z tego wynika dla Polski?
 1. **Suwerenność w łańcuchu wartości:** Unikanie jednostronnych zależności technologicznych (vendor lock-in) w administracji i kluczowych sektorach.

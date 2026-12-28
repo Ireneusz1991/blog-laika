@@ -1027,6 +1027,42 @@
       "category": "kondensat",
       "title": "Kondensat (25 grudnia 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
       "url": ""
+    },
+    {
+      "date": "2026-12-28",
+      "category": "technologia",
+      "title": "Architektura przełomu czy kosztowna moda? Chłodny audyt: Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "gospodarka",
+      "title": "Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę",
+      "url": "https://www.bankier.pl/wiadomosc/ostatnia-sesja-w-roku-na-ksiegowanie-strat-przyniosla-wzrosty-gieldy-w-dniu-ataku-na-kube-9244277.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "historia",
+      "title": "98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne",
+      "url": "https://dzieje.pl/wiadomosci/98-lat-pll-lot-od-przedwojennych-tras-po-dalekie-polaczenia-miedzykontynentalne"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "polityka",
+      "title": "Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie: Pomiędzy siłą buntu a bezwładem instytucji",
+      "url": "https://klubjagiellonski.pl/2026/12/28/lego-carlsberg-i-potega-danii-dlaczego-maly-kraj-potrafi-budowac-wielki-kapital-a-polska-nie/"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "eseje",
+      "title": "Przeciw utartym kliszom: What Child Is This",
+      "url": "https://www.astralcodexten.com/p/what-child-is-this"
+    },
+    {
+      "date": "2026-12-28",
+      "category": "kondensat",
+      "title": "Kondensat (28 grudnia 2026 r.): Sprzężenie krzemu, kapitału i siły państwa — wielowątkowa synteza trendów dnia",
+      "url": ""
     }
   ],
   "seen_rss_urls": {
@@ -1229,7 +1265,32 @@
       "title": "Co łączy papieża ze Stanowskim i MSWiA: Entuzjazm przełomu w zderzeniu z rzeczywistością",
       "seen_date": "2026-12-25",
       "category": "eseje"
+    },
+    "https://github.com/fournarin/claymation": {
+      "title": "Architektura przełomu czy kosztowna moda? Chłodny audyt: Claymation with Three.js",
+      "seen_date": "2026-12-28",
+      "category": "technologia"
+    },
+    "https://www.bankier.pl/wiadomosc/ostatnia-sesja-w-roku-na-ksiegowanie-strat-przyniosla-wzrosty-gieldy-w-dniu-ataku-na-kube-9244277.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci": {
+      "title": "Ostatnia sesja w roku na księgowanie strat przyniosła wzrosty. Giełdy w dniu ataku na Kubę",
+      "seen_date": "2026-12-28",
+      "category": "gospodarka"
+    },
+    "https://dzieje.pl/wiadomosci/98-lat-pll-lot-od-przedwojennych-tras-po-dalekie-polaczenia-miedzykontynentalne": {
+      "title": "98 lat PLL LOT: od przedwojennych tras po dalekie połączenia międzykontynentalne",
+      "seen_date": "2026-12-28",
+      "category": "historia"
+    },
+    "https://klubjagiellonski.pl/2026/12/28/lego-carlsberg-i-potega-danii-dlaczego-maly-kraj-potrafi-budowac-wielki-kapital-a-polska-nie/": {
+      "title": "Lego, Carlsberg i potęga Danii. Dlaczego mały kraj potrafi budować wielki kapitał, a Polska nie: Pomiędzy siłą buntu a bezwładem instytucji",
+      "seen_date": "2026-12-28",
+      "category": "polityka"
+    },
+    "https://www.astralcodexten.com/p/what-child-is-this": {
+      "title": "Przeciw utartym kliszom: What Child Is This",
+      "seen_date": "2026-12-28",
+      "category": "eseje"
     }
   },
-  "last_updated": "2026-12-25T14:47:04.613509"
+  "last_updated": "2026-12-28T18:48:26.459653"
 }
